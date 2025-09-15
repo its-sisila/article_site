@@ -10,6 +10,7 @@ A full-stack article website with React frontend and Node.js backend.
 ## Getting Started
 
 ### Frontend
+
 ```bash
 cd front-end
 npm install
@@ -17,6 +18,7 @@ npm run dev
 ```
 
 ### Backend
+
 ```bash
 cd back-end
 npm install
